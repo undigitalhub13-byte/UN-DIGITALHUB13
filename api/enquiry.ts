@@ -40,3 +40,22 @@ export async function handleEnquiryStage2Stub(payload: EnquiryPayload): Promise<
     },
   };
 }
+
+export async function POST(request: Request): Promise<Response> {
+  const payload = (await request.json().catch(() => ({}))) as Partial<EnquiryPayload>;
+  const result = await handleEnquiryStage2Stub({
+    fullName: payload.fullName ?? '',
+    email: payload.email ?? '',
+    phone: payload.phone ?? '',
+    companyName: payload.companyName,
+    selectedServices: Array.isArray(payload.selectedServices) ? payload.selectedServices : [],
+    projectDescription: payload.projectDescription ?? '',
+    additionalRequirements: payload.additionalRequirements,
+    turnstileToken: payload.turnstileToken,
+  });
+
+  return new Response(JSON.stringify(result.body), {
+    status: result.status,
+    headers: { 'Content-Type': 'application/json' },
+  });
+}
