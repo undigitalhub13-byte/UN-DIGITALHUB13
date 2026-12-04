@@ -42,7 +42,7 @@ export function FounderSection() {
               <div className="relative z-10 flex w-full items-center justify-between border-t border-lavender/15 pt-5 text-xs text-lavender">
                 <div>
                   <strong className="block text-sm font-semibold text-ice">
-                    M. Jaffer Sujaudeen
+                    Jaffer Sujaudeen M 
                   </strong>
                   <span>Founder · UN Digital Hub</span>
                 </div>
@@ -75,7 +75,7 @@ export function FounderSection() {
             <div className="mt-8 rounded-2xl border border-electric-indigo bg-electric-indigo/35 p-6 sm:p-7">
               <div className="flex flex-wrap items-center justify-between gap-4 border-b border-lavender/15 pb-4">
                 <h3 className="m-0 font-display text-3xl font-semibold text-ice">
-                  M. Jaffer Sujaudeen
+                  Jaffer Sujaudeen M 
                 </h3>
                 <img
                   src="/assets/suj-logo-light.png"
@@ -87,7 +87,7 @@ export function FounderSection() {
               <div className="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2">
                 <div>
                   <strong className="block text-sm font-bold text-cyan">
-                    Founder &amp; CEO
+                    Founder 
                   </strong>
                   <span className="mt-1 block text-sm text-ice">UN Digital Hub</span>
                 </div>
